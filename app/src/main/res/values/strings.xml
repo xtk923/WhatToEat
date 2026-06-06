@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">今天吃什么</string>
+    <string name="title_what_to_eat">今天吃什么？</string>
+    <string name="btn_dislike">不喜欢</string>
+    <string name="btn_like">就这个！</string>
+    <string name="btn_add_option">添加选项</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_pick_image">选择图片</string>
+    <string name="label_name">店名 / 描述</string>
+    <string name="label_description">备注 (可选)</string>
+    <string name="label_tags">标签</string>
+    <string name="label_address">地图链接 (可选)</string>
+    <string name="hint_name">例如：老王麻辣烫</string>
+    <string name="hint_description">例如：辣的、实惠</string>
+    <string name="hint_tags">输入标签后按回车</string>
+    <string name="btn_open_map">打开地图选择</string>
+    <string name="hint_address">从地图App复制链接后粘贴到这里</string>
+    <string name="open_map">打开地图查看路线</string>
+    <string name="no_options">还没有添加选项，点击右下角 + 添加吧！</string>
+    <string name="edit_option">编辑选项</string>
+    <string name="delete_option">删除</string>
+    <string name="confirm_delete">确定删除这个选项吗？</string>
+    <string name="confirm">确定</string>
+    <string name="choose_image_source">选择图片来源</string>
+    <string name="camera">拍照</string>
+    <string name="gallery">从相册选择</string>
+    <string name="clear_image">清除图片</string>
+    <string name="add_new_option">添加新选项</string>
+    <string name="change_image">更换图片</string>
+    <string name="food_image_desc">食物图片</string>
+    <string name="name_required">请输入名称</string>
+    <string name="delete_confirm">确定删除「%1$s」吗？</string>
+    <string name="nav_draw">抽卡</string>
+    <string name="nav_list">列表</string>
+    <string name="title_all_options">全部餐馆</string>
+    <string name="no_options_list">暂无餐馆，点击 + 添加吧</string>
+    <string name="similar_restaurant_exists">已有相似餐馆：</string>
+    <string name="similar_tag_exists">已有相似标签：</string>
+</resources>
